@@ -1,12 +1,10 @@
+<div align="center">
+
+<img src="./matrix-hero.gif" alt="Matrix Rain — Luca Simões D'Agostino" width="100%" />
 <p align="center">
   <a href="./README.md"><img src="https://img.shields.io/badge/PT--BR-000000?style=for-the-badge&labelColor=000000&color=003300" alt="Ler em português" /></a>
   <a href="./README.en.md"><img src="https://img.shields.io/badge/English-00FF41?style=for-the-badge&labelColor=00FF41&color=00FF41" alt="English — current language" /></a>
 </p>
-
-<div align="center">
-
-<img src="./matrix-hero.gif" alt="Matrix Rain — Luca Simões D'Agostino" width="100%" />
-
 **Software Development (Multiplatform) student focused on data/BI, with an interest in back-end. Open to internships.**
 
 </div>
