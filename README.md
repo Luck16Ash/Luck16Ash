@@ -11,8 +11,18 @@
 <sub>EN: Software development student focused on data/BI, interested in back-end. Open to internships.</sub>
 
 </div>
-
-<h1 align="center"> <strong> 🟢 PROJETOS & PORTFÓLIOS EM DESTAQUE </strong></h1>
+<div align = "center">
+  <h1><strong>🟢 🛠️ STACKS PRINCIPAIS</strong></h1>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" alt="SQL" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+</div>  
+<h1 align="center"> <strong> 🟢 🚀 PROJETOS & PORTFÓLIOS EM DESTAQUE </strong></h1>
 
 | Sistema / Repositório | Descrição | Tecnologias | Acesso |
 | :--- | :--- | :--- | :---: |
