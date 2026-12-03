@@ -9,8 +9,6 @@
 
 **Estudante de Desenvolvimento de Software Multiplataforma, com foco em dados/BI e interesse em back-end.**
 
-<sub>EN: Software development student focused on data/BI, interested in back-end. Open to internships.</sub>
-
 </div>
 <div>
   <h1><strong>🟢 🛠️ STACKS PRINCIPAIS</strong></h1>
