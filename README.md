@@ -27,14 +27,10 @@
 | 🧁 **[PM Bem-Casados](https://github.com/Luck16Ash/PM-Bem-Casados)** | Em andamento, em squad de 5 pessoas. Plataforma para uma confeiteira do bairro divulgar os bem-casados e alcançar mais clientes. | ![Java](https://img.shields.io/badge/Java-000000?style=flat-square&logo=openjdk&logoColor=00FF41&labelColor=000000&color=003300) ![Angular](https://img.shields.io/badge/Angular-000000?style=flat-square&logo=angular&logoColor=00FF41&labelColor=000000&color=003300) | [![Código](https://img.shields.io/badge/C%C3%B3digo-000000?style=flat-square&logo=github&logoColor=00FF41&labelColor=000000&color=003300)](https://github.com/Luck16Ash/PM-Bem-Casados) |
 | 🎓 **[InteliBolsas](https://github.com/Luck16Ash/InteliBolsas)** | Sistema acadêmico para gestão e divulgação de bolsas de estudo, com cadastro, filtros e organização dos dados. | ![PHP](https://img.shields.io/badge/PHP-000000?style=flat-square&logo=php&logoColor=00FF41&labelColor=000000&color=003300) ![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=00FF41&labelColor=000000&color=003300) | [![Código](https://img.shields.io/badge/C%C3%B3digo-000000?style=flat-square&logo=github&logoColor=00FF41&labelColor=000000&color=003300)](https://github.com/Luck16Ash/InteliBolsas) |
 
-<div align="center">
-<table align="center">
-<tr>
-<td><img width="600" height="400" src="https://github-stats-extended.vercel.app/api?username=Luck16Ash&show_icons=true&line_height=30&card_width=500&hide_border=false&border_color=00FF41&bg_color=000000&title_color=00FF41&text_color=FFFFFF&icon_color=00FF41&ring_color=003300&locale=pt-br&cache_seconds=1800" alt="Stats Luca" /></td>
-<td><img width="600" height="400" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luck16Ash&layout=normal&hide_border=false&border_color=00FF41&bg_color=000000&title_color=00FF41&text_color=FFFFFF&langs_count=8&card_width=700" alt="Top Langs Luca" /></td>
-</tr>
-</table>
-</div>
+<p align="center">
+  <img src="./cards/github-stats.svg" width="48%" alt="Estatísticas do GitHub de Luca" />
+  <img src="./cards/top-langs.svg" width="48%" alt="Linguagens mais usadas por Luca" />
+</p>
 
 <h1> <strong> 🟢 💬 VAMOS CONVERSAR? </strong> </h1>
 <br/><br/>
@@ -44,7 +40,3 @@
 [![Gmail](https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000&color=003300)](mailto:ldagostino592@gmail.com)
 
 </div>
-</div>
-
-
-
