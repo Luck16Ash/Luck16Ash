@@ -38,9 +38,12 @@
 <td><img width="600" height="400" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luck16Ash&layout=normal&hide_border=false&border_color=00FF41&bg_color=000000&title_color=00FF41&text_color=FFFFFF&langs_count=8&card_width=700" alt="Top Langs Luca" /></td>
 </tr>
 </table>
+</div>
 
-<br/><br/>
 <h1> <strong> 🟢 💬 VAMOS CONVERSAR? </strong> </h1>
+<br/><br/>
+<div align = "center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41&labelColor=000000&color=003300)](https://www.linkedin.com/in/luca-d-agostino-a0061130b/)
 [![Gmail](https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000&color=003300)](mailto:ldagostino592@gmail.com)
 
