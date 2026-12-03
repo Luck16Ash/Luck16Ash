@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="./README.md"><img src="https://img.shields.io/badge/PT--BR-00FF41?style=for-the-badge&labelColor=00FF41&color=00FF41" alt="Português (Brasil) — idioma atual" /></a>
+  <a href="./README.en.md"><img src="https://img.shields.io/badge/English-000000?style=for-the-badge&labelColor=000000&color=003300" alt="Read in English" /></a>
+</p>
+
 <div align="center">
 
 <img src="./matrix-hero.gif" alt="Matrix Rain — Luca Simões D'Agostino" width="100%" />
