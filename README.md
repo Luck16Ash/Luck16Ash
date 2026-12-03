@@ -30,13 +30,15 @@
 <div align="center">
 
 <img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api?username=Luck16Ash&show_icons=true&line_height=30&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00C853&icon_color=00FF41&ring_color=003300&locale=pt-br&cache_seconds=1800"
+  height="200"
+  align="center"
+  src="https://github-stats-extended.vercel.app/api?username=Luck16Ash&show_icons=true&line_height=30&card_width=500&hide_border=false&border_color=00FF41&bg_color=000000&title_color=00FF41&text_color=FFFFFF&icon_color=00FF41&ring_color=003300&locale=pt-br&cache_seconds=1800"
   alt="Stats Luca"
 />
 <img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luck16Ash&layout=pie&hide_border=true&bg_color=000000&title_color=00FF41&text_color=00C853&langs_count=8&card_width=500"
+  height="200"
+  align="center"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luck16Ash&layout=normal&hide_border=false&border_color=00FF41&bg_color=000000&title_color=00FF41&text_color=FFFFFF&langs_count=8&card_width=720"
   alt="Top Langs Luca"
 />
 
@@ -46,3 +48,6 @@
 [![Gmail](https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=00FF41&labelColor=000000&color=003300)](mailto:ldagostino592@gmail.com)
 
 </div>
+
+
+
