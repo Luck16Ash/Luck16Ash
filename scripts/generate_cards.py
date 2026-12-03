@@ -167,12 +167,42 @@ def demo_data():
     return stats, langs
 
 
-def fmt_int(n):
-    return f"{n:,}".replace(",", ".")
+STRINGS = {
+    "pt": {
+        "stats_title": "Estatísticas do GitHub",
+        "stars": "Total de estrelas",
+        "contributions": "Contribuições (12 meses)",
+        "prs": "Pull Requests (12 meses)",
+        "issues": "Issues (12 meses)",
+        "contributed_to": "Contribuiu para",
+        "langs_title": "Linguagens mais usadas",
+        "no_langs": "Sem dados de linguagens.",
+        "no_data": "Sem dados",
+        "suffix": "",
+    },
+    "en": {
+        "stats_title": "GitHub Stats",
+        "stars": "Total stars",
+        "contributions": "Contributions (12 months)",
+        "prs": "Pull requests (12 months)",
+        "issues": "Issues (12 months)",
+        "contributed_to": "Contributed to",
+        "langs_title": "Most used languages",
+        "no_langs": "No language data.",
+        "no_data": "No data",
+        "suffix": ".en",
+    },
+}
 
 
-def fmt_pct(p):
-    return f"{p:.1f}".replace(".", ",") + "%"
+def fmt_int(n, lang="pt"):
+    text = f"{n:,}"
+    return text.replace(",", ".") if lang == "pt" else text
+
+
+def fmt_pct(p, lang="pt"):
+    text = f"{p:.1f}"
+    return (text.replace(".", ",") if lang == "pt" else text) + "%"
 
 
 ICONS = {
@@ -205,27 +235,28 @@ def svg_open(title, desc):
     )
 
 
-def stats_card(stats):
+def stats_card(stats, lang="pt"):
+    t = STRINGS[lang]
     rows = [
-        ("star", "Total de estrelas", stats["stars"]),
-        ("commit", "Contribuições (12 meses)", stats["contributions"]),
-        ("pr", "Pull Requests (12 meses)", stats["prs"]),
-        ("issue", "Issues (12 meses)", stats["issues"]),
-        ("fork", "Contribuiu para", stats["contributed_to"]),
+        ("star", t["stars"], stats["stars"]),
+        ("commit", t["contributions"], stats["contributions"]),
+        ("pr", t["prs"], stats["prs"]),
+        ("issue", t["issues"], stats["issues"]),
+        ("fork", t["contributed_to"], stats["contributed_to"]),
     ]
     desc = "; ".join(f"{label}: {value}" for _, label, value in rows)
-    out = [svg_open("Estatísticas do GitHub", desc)]
+    out = [svg_open(t["stats_title"], desc)]
     out.append(icon("pulse", 24, 26, 1.25))
-    out.append(f'<text x="50" y="42" font-size="18" font-weight="700" fill="{TITLE}">Estatísticas do GitHub</text>')
+    out.append(f'<text x="50" y="42" font-size="18" font-weight="700" fill="{TITLE}">{html.escape(t["stats_title"])}</text>')
 
-    value_x = 262 if SHOW_RANK else 380
+    value_x = 272 if SHOW_RANK else 380
     for i, (name, label, value) in enumerate(rows):
         y = 82 + i * 28
         out.append(icon(name, 24, y - 12))
         out.append(f'<text x="50" y="{y}" font-size="14" fill="{TEXT}">{html.escape(label)}</text>')
         out.append(
             f'<text x="{value_x}" y="{y}" font-size="14" font-weight="700" fill="{VALUE}" '
-            f'text-anchor="end">{fmt_int(value)}</text>'
+            f'text-anchor="end">{fmt_int(value, lang)}</text>'
         )
 
     if SHOW_RANK:
@@ -252,18 +283,19 @@ def stats_card(stats):
     return "".join(out)
 
 
-def langs_card(langs):
+def langs_card(langs, lang="pt"):
+    t = STRINGS[lang]
     top = sorted(langs.items(), key=lambda kv: kv[1]["size"], reverse=True)[:MAX_LANGS]
     total = sum(v["size"] for _, v in top) or 1
     shares = [(name, v["color"], v["size"] / total * 100) for name, v in top]
 
-    desc = ", ".join(f"{n} {fmt_pct(p)}" for n, _, p in shares) or "Sem dados"
-    out = [svg_open("Linguagens mais usadas", desc)]
+    desc = ", ".join(f"{n} {fmt_pct(p, lang)}" for n, _, p in shares) or t["no_data"]
+    out = [svg_open(t["langs_title"], desc)]
     out.append(icon("code", 24, 26, 1.25))
-    out.append(f'<text x="50" y="42" font-size="18" font-weight="700" fill="{TITLE}">Linguagens mais usadas</text>')
+    out.append(f'<text x="50" y="42" font-size="18" font-weight="700" fill="{TITLE}">{html.escape(t["langs_title"])}</text>')
 
     if not shares:
-        out.append(f'<text x="24" y="110" font-size="14" fill="{TEXT}">Sem dados de linguagens.</text></svg>')
+        out.append(f'<text x="24" y="110" font-size="14" fill="{TEXT}">{html.escape(t["no_langs"])}</text></svg>')
         return "".join(out)
 
     bar_x, bar_y, bar_w, bar_h = 24, 62, 372, 10
@@ -286,7 +318,7 @@ def langs_card(langs):
         out.append(f'<text x="{cx0 + 18}" y="{y}" font-size="13" fill="{TEXT}">{html.escape(name)}</text>')
         out.append(
             f'<text x="{cx0 + 176}" y="{y}" font-size="13" font-weight="700" fill="{VALUE}" '
-            f'text-anchor="end">{fmt_pct(pct)}</text>'
+            f'text-anchor="end">{fmt_pct(pct, lang)}</text>'
         )
 
     out.append("</svg>")
@@ -304,10 +336,12 @@ def main():
         stats, langs = collect(graphql(QUERY, {"login": LOGIN}))
 
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "github-stats.svg"), "w", encoding="utf-8") as f:
-        f.write(stats_card(stats))
-    with open(os.path.join(out_dir, "top-langs.svg"), "w", encoding="utf-8") as f:
-        f.write(langs_card(langs))
+    for lang, t in STRINGS.items():
+        suffix = t["suffix"]
+        with open(os.path.join(out_dir, f"github-stats{suffix}.svg"), "w", encoding="utf-8") as f:
+            f.write(stats_card(stats, lang))
+        with open(os.path.join(out_dir, f"top-langs{suffix}.svg"), "w", encoding="utf-8") as f:
+            f.write(langs_card(langs, lang))
     print(f"Cards gerados em {out_dir}/")
 
 
