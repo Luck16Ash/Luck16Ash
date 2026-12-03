@@ -12,7 +12,7 @@
 
 </div>
 
-<h1 align="center"> <strong> PROJETOS & PORTFÓLIOS EM DESTAQUE </strong></h1>
+<h1 align="center"> <strong> 🟢 PROJETOS & PORTFÓLIOS EM DESTAQUE </strong></h1>
 
 | Sistema / Repositório | Descrição | Tecnologias | Acesso |
 | :--- | :--- | :--- | :---: |
