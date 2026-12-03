@@ -12,9 +12,7 @@
 
 </div>
 
-<div align="center">
-  <img src="./banner-projetos.png" alt="Projetos em Destaque" width="100%" />
-</div>
+<h1 align="center"> <strong> PROJETOS & PORTFÓLIOS EM DESTAQUE </strong></h1>
 
 | Sistema / Repositório | Descrição | Tecnologias | Acesso |
 | :--- | :--- | :--- | :---: |
