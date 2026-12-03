@@ -26,7 +26,7 @@
 <table align="center">
 <tr>
 <td><img width="500" height="250" src="https://github-stats-extended.vercel.app/api?username=Luck16Ash&show_icons=true&line_height=30&card_width=500&hide_border=false&border_color=00FF41&bg_color=000000&title_color=00FF41&text_color=FFFFFF&icon_color=00FF41&ring_color=003300&locale=pt-br&cache_seconds=1800" alt="Stats Luca" /></td>
-<td><img width="500" height="250" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luck16Ash&layout=normal&hide_border=false&border_color=00FF41&bg_color=000000&title_color=00FF41&text_color=FFFFFF&langs_count=8&card_width=500" alt="Top Langs Luca" /></td>
+<td><img width="500" height="250" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Luck16Ash&layout=normal&hide_border=false&border_color=00FF41&bg_color=000000&title_color=00FF41&text_color=FFFFFF&langs_count=8&card_width=1000" alt="Top Langs Luca" /></td>
 </tr>
 </table>
 <br/><br/>
