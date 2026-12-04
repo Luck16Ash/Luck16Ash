@@ -11,7 +11,7 @@
 
 ## 🟢 Sobre mim
 
-Sou estudante de **Desenvolvimento de Software Multiplataforma (DSM) na FATEC Zona Sul**, com interesse em Engenharia de Dados e Desenvolvimento Back-end.
+Sou estudante de **Desenvolvimento de Software Multiplataforma (DSM) na FATEC Zona Sul**, com foco em Engenharia de Dados e interesse em Desenvolvimento Back-end.
 
 Gosto de investigar problemas, entender o contexto antes de tomar decisões e desenvolver soluções que conectem software às necessidades reais de negócio. Tenho interesse especial em bancos de dados, automação de processos, APIs e organização e integridade das informações.
 
