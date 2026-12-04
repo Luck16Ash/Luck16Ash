@@ -13,7 +13,7 @@
 
 ## 🟢 About me
 
-I am a **Software Development (Multiplatform) student at FATEC Zona Sul**, interested in Data Engineering and Back-end Development.
+I am a **Software Development (Multiplatform) student at FATEC Zona Sul**, focused on Data Engineering and interested in Back-end Development.
 
 I enjoy investigating problems, understanding the context before making decisions, and developing solutions that connect software with real business needs. I am particularly interested in databases, process automation, APIs, and data organization and integrity.
 
