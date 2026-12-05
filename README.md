@@ -17,7 +17,7 @@ Gosto de investigar problemas, entender o contexto antes de tomar decisões e de
 
 Atualmente, estou fortalecendo minha base em programação, desenvolvimento de aplicações e manipulação de dados por meio de estudos e projetos práticos. Também atuo como **cofundador e coordenador de operações da Segunda Vitrine**, iniciativa estudantil que aproxima talentos de empresas por meio de soluções digitais.
 
-<h2 align="center">🟢 🛠️ STACKS PRINCIPAIS</h2>
+<h2>🟢 🛠️ STACKS PRINCIPAIS</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
