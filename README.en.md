@@ -19,7 +19,7 @@ I enjoy investigating problems, understanding the context before making decision
 
 I am currently strengthening my foundations in programming, application development, and data manipulation through practical studies and projects. I also work as **Co-founder and Operations Coordinator at Segunda Vitrine**, a student initiative that connects talent with companies through digital solutions.
 
-<h2 align="center">🟢 🛠️ MAIN STACKS</h2>
+<h2>🟢 🛠️ MAIN STACKS</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
